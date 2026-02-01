@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    min-height: 100vh;
+    width: 100%;
+
+    display: grid;
+    grid-template-rows: auto 1fr;
+
+    background: linear-gradient(#303030,  #353535);
+
+    font-family: "Roboto", sans-serif;
+}
+
+.header ul{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+
+    height: 3rem;
+    gap: 2rem;
+}
+
+.header ul a{
+   
+
+   
+    color: aliceblue;
+
+    list-style: none;
+
+    cursor: pointer;
+}
+
+.header li{
+    transition: color 1s ease;
+}
+
+.header ul li:hover{
+    color: #a8a8a8;
+}
+
+.about{
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+
+    flex-direction: column;
+}
+
+.about img{
+    width: clamp( 120px, 25vw, 200px );
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+
+    margin-top: 2rem;
+}
+
+.about img{
+    transition: transform 0.3s ease;
+}
+
+.about img:hover{
+    transform: scale( 1.05 );
+}
+
+.about h2{
+    color: aliceblue;
+    text-align: center;
+    margin-top: 2rem;
+    font-weight: 300;
+    letter-spacing: 0.2rem;
+}
+
+.about p{
+    background-color: transparent;   
+    border: 1px solid rgba(255, 255, 255, 0.226);
+    border-radius: 12px;
+
+    color: antiquewhite;
+    margin-top: 2rem;
+    font-weight: 300;
+
+    width: min(90%, 30rem);
+
+    padding: 1rem;
+    line-height: 1.7rem;
+
+    text-align: center;
+}
+
+.projects{
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+
+    flex-direction: column;
+
+    margin-top: 5rem;
+}
+
+.projects h1{
+    color: aliceblue;
+}
+
+.projects-img{
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 3rem;
+    gap: 3rem;
+}
+.projects-img img{
+    width: clamp( 150px, 25vw, 260px);
+    height: clamp( 100px, auto, 120px);
+    transition: transform 1s ease; 
+    border-radius: 8%;  
+}
+
+.projects-img img:hover{
+    transform: scale( 1.8 );
+}
+
+.cv{
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-direction: column;
+
+    padding: 2rem;
+}
+
+.cv h2{
+
+    color: aliceblue;
+
+}
+
+.cv a{
+
+    margin-top: 2rem;
+    background: transparent;
+    border: 1px solid #50505075;
+    border-radius: 5%;
+    padding: clamp( 0.5rem, 2vw, 1.2rem ) clamp( 1.4rem, 5vw, 2.6rem);
+}
+
+.cv i{
+    width: 100%;
+    height: auto;
+
+    color: aliceblue;
+
+    transition: transform 1s ease;
+}
+
+.cv i:hover{
+    transform: scale(1.5);
+}
+
+.contact ul{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    
+    flex-direction: row
+}
+
+.contact ul a{
+    
+
+    gap: 2rem;
+    list-style: none;
+
+    color: aliceblue;
+    cursor: pointer;
+    padding: 1rem;
+
+    margin-bottom: 2rem;
+}
